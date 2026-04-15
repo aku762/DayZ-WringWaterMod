@@ -1,0 +1,47 @@
+# =========================
+# DayZ Build Output
+# =========================
+@*/
+*.pbo
+*.pbo.*
+*.bisign
+*.bikey
+
+# =========================
+# Logs / Temp Files
+# =========================
+*.log
+*.rpt
+*.tmp
+
+# =========================
+# Windows junk
+# =========================
+Thumbs.db
+Desktop.ini
+
+# =========================
+# Editor / IDE
+# =========================
+.vscode/
+.idea/
+*.code-workspace
+
+# =========================
+# Backup / temp files
+# =========================
+*~
+*.bak
+*.old
+
+# =========================
+# DayZ Tools / local workspace
+# =========================
+DayZ Projects/
+P:/
+
+# =========================
+# Optional: ignore test junk
+# =========================
+test/
+sandbox/
