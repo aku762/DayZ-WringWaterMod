@@ -1,0 +1,17 @@
+0.9.0
+- Initial release
+
+- Added wring into container mechanic
+- Added wring into mouth mechanic (rain only, always clean)
+- Wetness-based water yield system (drenched / soaking / wet)
+- Supported containers:
+  - Water bottles
+  - Glass bottles
+  - Canteens
+  - Cooking pots
+  - Jerry cans
+  - Radiators
+
+- Radiators receive clean water only
+- Added contamination (cholera) chance when wringing into containers
+- Dynamic action text for radiator

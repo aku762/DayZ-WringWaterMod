@@ -1,0 +1,10 @@
+name = "WringWaterMod";
+picture = "preview.png";
+logoSmall = "preview.png";
+logo = "preview.png";
+logoOver = "preview.png";
+tooltip = "WringWaterMod";
+overview = "Adds wringing water into containers and mouth.";
+action = "";
+author = "Johan";
+version = "0.9.0";

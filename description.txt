@@ -1,0 +1,20 @@
+Wring water from wet clothing into containers or directly into your mouth.
+
+• Works with bottles, canteens, pots, jerry cans, and radiators
+• Water output depends on clothing wetness
+
+Wring into Mouth:
+• Only available while it is raining
+• Always produces clean drinking water
+
+Rain is treated as continuously rinsing the clothing, allowing safe hydration even after exposure to ocean or dirty water.
+
+Wring into Container:
+• Always available
+• Each wring has a small chance to introduce contamination (cholera)
+
+Repeated use increases risk — treat or purify collected water when possible.
+
+Radiators always receive clean water.
+
+Designed as an emergency survival mechanic — not a replacement for proper water sources.
