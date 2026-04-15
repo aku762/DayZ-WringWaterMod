@@ -1,4 +1,4 @@
-# WringWaterMod
+# DayZ WringWaterMod
 
 Adds the ability to wring water from wet clothing into containers or directly into your mouth.
 
